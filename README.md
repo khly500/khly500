@@ -7,7 +7,7 @@
 
 ## سِياق
 
-**[suyaq.com](https://suyaq.com)** مرجع عربي مجاني ومفتوح المصدر للمطور العربي: برومبتات وأكواد جاهزة للنسخ، وأدوات للنص العربي تعمل مباشرة في المتصفح.
+موقع **[suyaq.com](https://suyaq.com)** مرجع عربي مجاني ومفتوح المصدر للمطور العربي: برومبتات وأكواد جاهزة للنسخ، وأدوات للنص العربي تعمل مباشرة في المتصفح.
 
 - المستودع: [suyaq-Ai-web/suyaq-reference](https://github.com/suyaq-Ai-web/suyaq-reference)
 - [الأدوات](https://suyaq.com/tools/) · [واجهة المطورين](https://suyaq.com/api/) · [MCP](https://suyaq.com/mcp/)
