@@ -9,7 +9,7 @@
 
 موقع **[tatweea.com](https://tatweea.com)** مرجع عربي مجاني ومفتوح المصدر للمطور العربي: برومبتات وأكواد جاهزة للنسخ، وأدوات للنص العربي تعمل مباشرة في المتصفح.
 
-- المستودع: [khly500/suyaq-reference](https://github.com/khly500/suyaq-reference)
+- المستودع: [khly500/tatweea.com](https://github.com/khly500/tatweea.com)
 - [الأدوات](https://tatweea.com/tools/) · [واجهة المطورين](https://tatweea.com/api/) · [MCP](https://tatweea.com/mcp/)
 
 ## روابط
