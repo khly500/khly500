@@ -5,15 +5,15 @@
 من سكاكا، منطقة الجوف. خبير منتجات ذهبي في منتديات Google ومرشد محلي.
 مهتم بتطوير البنية التحتية للذكاء الاصطناعي وتقنيات اللغة العربية.
 
-## سِياق
+## تطويع
 
-موقع **[suyaq.com](https://suyaq.com)** مرجع عربي مجاني ومفتوح المصدر للمطور العربي: برومبتات وأكواد جاهزة للنسخ، وأدوات للنص العربي تعمل مباشرة في المتصفح.
+موقع **[tatweea.com](https://tatweea.com)** مرجع عربي مجاني ومفتوح المصدر للمطور العربي: برومبتات وأكواد جاهزة للنسخ، وأدوات للنص العربي تعمل مباشرة في المتصفح.
 
-- المستودع: [suyaq-Ai-web/suyaq-reference](https://github.com/suyaq-Ai-web/suyaq-reference)
-- [الأدوات](https://suyaq.com/tools/) · [واجهة المطورين](https://suyaq.com/api/) · [MCP](https://suyaq.com/mcp/)
+- المستودع: [khly500/suyaq-reference](https://github.com/khly500/suyaq-reference)
+- [الأدوات](https://tatweea.com/tools/) · [واجهة المطورين](https://tatweea.com/api/) · [MCP](https://tatweea.com/mcp/)
 
 ## روابط
 
-[skakh.com](https://skakh.com) · [info@skakh.com](mailto:info@skakh.com)
+[tatweea.com](https://tatweea.com) · [khalil@tatweea.com](mailto:khalil@tatweea.com)
 
 </div>
